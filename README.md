@@ -2,7 +2,8 @@
 
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0B1630,50:123B69,100:087EAE&height=190&section=header&text=SALMAN%20FAISAL&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20DIGITAL%20MARKETING&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0B1630,50:123B69,100:087EAE\&height=190\&section=header\&text=SALMAN%20FAISAL\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=38\&desc=WEB%20DEVELOPER%20%7C%20DIGITAL%20MARKETING\&descAlignY=60\&descSize=15)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1630,50:123B69,100:087EAE&height=190&section=header&text=SALMAN&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20DIGITAL%20MARKETING&descAlignY=60&descSize=15" width="100%" />
+
 
 \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1200&color=36BFFA&center=true&vCenter=true&width=550&lines=Building+Modern+Web+Experiences;Developing+Web+Applications;Growing+Digital+Presence+Through+SEO](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=15\&duration=3000\&pause=1200\&color=36BFFA\&center=true\&vCenter=true\&width=550\&lines=Building+Modern+Web+Experiences;Developing+Web+Applications;Growing+Digital+Presence+Through+SEO)" />
 

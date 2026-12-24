@@ -91,35 +91,6 @@ Improving website visibility and supporting digital growth.
 </tr>
 </table>
 
-## Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Web GIS — Disaster Mapping
-
-A geographic information system project for disaster mapping and mitigation in Banjarnegara.
-
-`GIS` `Laravel` `Web Development`
-
-[View Repository](YOUR_GIS_REPOSITORY_URL)
-
-</td>
-<td width="50%" valign="top">
-
-### Laravel Web Development
-
-Web application development, database management, and responsive interfaces.
-
-`Laravel` `PHP` `MySQL`
-
-[View Repository](YOUR_LARAVEL_REPOSITORY_URL)
-
-</td>
-</tr>
-</table>
-
 ## GitHub Statistics
 
 <div align="center">

@@ -32,29 +32,31 @@ I work on developing web applications, managing website platforms, and improving
 - Improving website performance and search visibility through SEO.
 
 
+
 ## Tech Stack
 
 <div align="center">
 
-### Development
-
-<img src="https://skillicons.dev/icons?i=php,laravel,js,react,html,css,mysql,postgres,git,github,vscode,postman&theme=dark" />
+<img src="https://icon-marquee.giann.dev/v1/marquee?i=php,laravel,js,react,tailwind,html,css,mysql,postgres,git,github,vscode,postman&width=900" width="100%" alt="Animated Technology Icons" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/pgAdmin-Database%20Management-336791?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/QGIS-Geospatial%20Tools-589632?style=flat-square&logo=qgis&logoColor=white" />
+### Other Tools
+
+<img src="https://img.shields.io/badge/pgAdmin-Database%20Management-336791?style=flat-square" />
+<img src="https://img.shields.io/badge/QGIS-Geospatial-589632?style=flat-square" />
 
 <br/><br/>
 
-### AI & Development Tools
+### AI Development Tools
 
-<img src="https://img.shields.io/badge/Claude_Code-AI%20Coding-D97757?style=flat-square&logo=claude&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-AI%20Coding-D97757?style=flat-square" />
 <img src="https://img.shields.io/badge/OpenCode-AI%20Coding-555555?style=flat-square" />
 <img src="https://img.shields.io/badge/Antigravity-AI%20IDE-4285F4?style=flat-square" />
-<img src="https://img.shields.io/badge/Google_Stitch-UI%20Design-4285F4?style=flat-square&logo=google&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Stitch-UI%20Design-4285F4?style=flat-square" />
 
 </div>
+
 
 
 ## What I Do

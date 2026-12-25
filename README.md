@@ -1,4 +1,3 @@
-
 # Salman
 
 <div align="center">
@@ -39,14 +38,14 @@ I work on developing web applications, managing website platforms, and improving
 
 <img src="https://icon-marquee.giann.dev/v1/marquee?i=php,laravel,js,react,tailwind,html,css,mysql,postgres,git,github,vscode,postman&width=900" width="100%" alt="Animated Technology Icons" />
 
-<br/><br/>
+<br/>
 
 ### Other Tools
 
 <img src="https://img.shields.io/badge/pgAdmin-Database%20Management-336791?style=flat-square" />
 <img src="https://img.shields.io/badge/QGIS-Geospatial-589632?style=flat-square" />
 
-<br/><br/>
+<br/>
 
 ### AI Development Tools
 

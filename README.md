@@ -92,11 +92,7 @@ Improving website visibility and supporting digital growth.
 </tr>
 </table>
 
-## GitHub Statistics
-
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=silminnn&show_icons=true&hide_border=true&bg_color=0B1630&title_color=36BFFA&icon_color=36BFFA&text_color=C9D1D9" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=silminnn&layout=compact&hide_border=true&bg_color=0B1630&title_color=36BFFA&text_color=C9D1D9" />
 
